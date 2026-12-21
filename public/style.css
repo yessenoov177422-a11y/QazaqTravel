@@ -1,4 +1,4 @@
-* {
+﻿* {
   box-sizing: border-box;
 }
 
@@ -93,7 +93,7 @@ h2 {
             rgba(12, 34, 29, 0.45),
             rgba(12, 34, 29, 0.12)
         ),
-        url("https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fzabugorshiki.com%2Fwp-content%2Fuploads%2F2022%2F09%2Fbal.jpg&sp=1797822756T7ccbe1dbbf35896f6d659448e265109f9c02eb5b1b524296de172200f05d43eb")
+        url("images/hero.jpg")
          center 55% / cover no-repeat;
 }
 
@@ -1603,3 +1603,4 @@ body.dark {
   .contact-layout { grid-template-columns: minmax(0, 1fr); }
   .contact-page .form-wrap, .contact-info { padding: 20px; }
 }
+
