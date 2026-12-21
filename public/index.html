@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QazaqTravel | Explore Kazakhstan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="mid.js" defer></script>
+    <script src="js/cards.js" defer></script>
+</head>
+<body>
+    <button id="scroll-top" class="scroll-top" type="button" aria-label="Back to top">↑</button>
+    
+
+   
+    <header class="header">
+       
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Qazaq<span>Travel.</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+      
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO KAZAKHSTAN</p>
+
+                <h1>Discover the Beauty of <span>Kazakhstan</span></h1>
+
+                <p class="hero-text">
+                    Explore breathtaking mountains, endless steppes,
+                    beautiful lakes, and the rich culture of Central Asia.
+                    Your next adventure starts here.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn btn-primary">
+                        Explore Destinations
+                    </a>
+                </div>
+            </div>
+
+        
+        </section>
+
+       
+        <section class="destinations section" id="destinations">
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">EXPLORE THE COUNTRY</p>
+                    <h2>Popular Destinations</h2>
+                </div>
+            </div>  
+
+            <p><label for="search">Search destinations </label><input id="search" type="search" placeholder="Name or category"></p>
+            <p id="status" role="status">Loading…</p>
+            <div class="destination-grid" id="cards"></div>
+        </section>
+
+       
+        <section class="cta">
+            <p class="subtitle">YOUR JOURNEY STARTS HERE</p>
+            <h2>Ready to Explore Kazakhstan?</h2>
+            <p>
+                Find your next destination and experience
+                the unforgettable beauty of our country.
+            </p>
+            <a href="#destinations" class="btn btn-light">
+                Start Exploring &rarr;
+            </a>
+        </section>
+    </main>
+
+   
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            Qazaq<span>Travel.</span>
+        </a>
+
+        <p>Discover Kazakhstan. Create unforgettable memories.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="contacts.html">Contacts</a>
+        </div>
+
+    
+    </footer>
+
+</body>
+</html>

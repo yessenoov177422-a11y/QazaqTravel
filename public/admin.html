@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | QazaqTravel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="mid.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Admin</h1>
+    <p id="admin-status" role="status"></p>
+    <h2>Messages</h2>
+    <ul id="messages"></ul>
+    <h2>Add destination</h2>
+    <form id="add-form">
+      <div class="field"><label for="name">Name</label><input id="name" name="name" required maxlength="100"></div>
+      <div class="field"><label for="category">Category</label><input id="category" name="category" required maxlength="30"></div>
+      <div class="field"><label for="description">Description</label><textarea id="description" name="description" required maxlength="1000"></textarea></div>
+      <div class="field"><label for="image">Image URL (optional)</label><input id="image" name="image" maxlength="1000"></div>
+      <button class="button" type="submit">Add destination</button>
+    </form>
+    <h2>Destinations</h2>
+    <ul id="list"></ul>
+  </main>
+</body>
+</html>
