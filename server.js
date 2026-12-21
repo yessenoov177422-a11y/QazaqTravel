@@ -82,3 +82,4 @@ app.use((error, req, res, next) => {
 
 const port = process.env.PORT || 3000;
 app.listen(port, () => console.log(`http://localhost:${port}`));
+app.get("/", (req, res) => res.redirect("/index.html"));
